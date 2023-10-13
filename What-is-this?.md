@@ -1,0 +1,1 @@
+This engine is a super basic 3D rendering engine, preferably a game engine. It currently runs a cube with a smiley face on it. It runs purely using JavaScript, HTML and css. No plugins.
